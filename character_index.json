@@ -1,0 +1,292 @@
+[
+  {
+    "slug": "otis-milburn",
+    "display": "Otis Milburn",
+    "tier": "S 核心主角",
+    "group": "主要人物",
+    "mentions": 839,
+    "episodes": 32,
+    "role": "性治疗师之子，全剧核心视角；擅长分析别人的亲密关系，却长期处理不好自己的欲望、羞耻、嫉妒和边界。",
+    "skill_name": "sex-education/otis-milburn"
+  },
+  {
+    "slug": "maeve-wiley",
+    "display": "Maeve Wiley",
+    "tier": "S 核心主角",
+    "group": "主要人物",
+    "mentions": 592,
+    "episodes": 32,
+    "role": "聪明、防御性强、阶层压力明显的女主线；核心不是酷，而是必须靠酷来保护自己。",
+    "skill_name": "sex-education/maeve-wiley"
+  },
+  {
+    "slug": "eric-effiong",
+    "display": "Eric Effiong",
+    "tier": "S 核心主角",
+    "group": "主要人物",
+    "mentions": 442,
+    "episodes": 32,
+    "role": "Otis 的好友，但不是工具人；承担酷儿成长、信仰、自我表达和友情边界主线。",
+    "skill_name": "sex-education/eric-effiong"
+  },
+  {
+    "slug": "jackson-marchetti",
+    "display": "Jackson Marchetti",
+    "tier": "A 主线角色",
+    "group": "主要人物",
+    "mentions": 312,
+    "episodes": 32,
+    "role": "明星学生与游泳冠军外壳下的高压青年；主线围绕期待、焦虑、身份和自我定义。",
+    "skill_name": "sex-education/jackson-marchetti"
+  },
+  {
+    "slug": "jean-milburn",
+    "display": "Jean Milburn",
+    "tier": "S 核心主角",
+    "group": "主要人物",
+    "mentions": 260,
+    "episodes": 32,
+    "role": "性治疗师、Otis母亲；越懂亲密关系理论，越暴露私人生活里的控制、孤独和边界问题。",
+    "skill_name": "sex-education/jean-milburn"
+  },
+  {
+    "slug": "adam-groff",
+    "display": "Adam Groff",
+    "tier": "S 核心主角",
+    "group": "主要人物",
+    "mentions": 248,
+    "episodes": 31,
+    "role": "从霸凌者、校长儿子、压抑者，到慢慢承认脆弱和爱的角色；成长弧线很强。",
+    "skill_name": "sex-education/adam-groff"
+  },
+  {
+    "slug": "michael-groff",
+    "display": "Michael Groff",
+    "tier": "A 主线角色",
+    "group": "主要人物",
+    "mentions": 224,
+    "episodes": 31,
+    "role": "校长/父亲权威崩塌后的重建线；和 Adam 是父子镜像。",
+    "skill_name": "sex-education/michael-groff"
+  },
+  {
+    "slug": "aimee-gibbs",
+    "display": "Aimee Gibbs",
+    "tier": "A 主线角色",
+    "group": "主要人物",
+    "mentions": 188,
+    "episodes": 31,
+    "role": "从甜妹到创伤恢复主线核心；价值在于温柔、身体自主和女性友谊。",
+    "skill_name": "sex-education/aimee-gibbs"
+  },
+  {
+    "slug": "ruby-matthews",
+    "display": "Ruby Matthews",
+    "tier": "A 主线角色",
+    "group": "主要人物",
+    "mentions": 168,
+    "episodes": 29,
+    "role": "校园女王外壳与家庭脆弱感并存；高防御自尊和形象控制非常突出。",
+    "skill_name": "sex-education/ruby-matthews"
+  },
+  {
+    "slug": "ola-nyman",
+    "display": "Ola Nyman",
+    "tier": "A 主线角色",
+    "group": "主要人物",
+    "mentions": 124,
+    "episodes": 20,
+    "role": "Otis关系线与Lily关系线的重要人物；代表边界、性取向探索和关系诚实。",
+    "skill_name": "sex-education/ola-nyman"
+  },
+  {
+    "slug": "isaac-goodwin",
+    "display": "Isaac Goodwin",
+    "tier": "A 主线角色",
+    "group": "主要人物",
+    "mentions": 108,
+    "episodes": 25,
+    "role": "Maeve邻居与亲密关系线关键角色；敏感、聪明，也有控制和自我保护的一面。",
+    "skill_name": "sex-education/isaac-goodwin"
+  },
+  {
+    "slug": "cal-bowman",
+    "display": "Cal Bowman",
+    "tier": "A 主线角色",
+    "group": "主要人物",
+    "mentions": 99,
+    "episodes": 17,
+    "role": "非二元身份线核心角色；主线集中在身体、制服、制度压力、被看见和被尊重。",
+    "skill_name": "sex-education/cal-bowman"
+  },
+  {
+    "slug": "viv-odusanya",
+    "display": "Viv Odusanya",
+    "tier": "A 主线角色",
+    "group": "主要人物",
+    "mentions": 94,
+    "episodes": 25,
+    "role": "高成就学生、Jackson好友；代表理性、野心、友情和亲密关系风险识别。",
+    "skill_name": "sex-education/viv-odusanya"
+  },
+  {
+    "slug": "lily-iglehart",
+    "display": "Lily Iglehart",
+    "tier": "A 主线角色",
+    "group": "主要人物",
+    "mentions": 67,
+    "episodes": 21,
+    "role": "幻想、外星、性想象、创作和羞耻自我接纳线独特，很适合风格化角色skill。",
+    "skill_name": "sex-education/lily-iglehart"
+  },
+  {
+    "slug": "hope-haddon",
+    "display": "Hope Haddon",
+    "tier": "B 重要配角",
+    "group": "次要人物",
+    "mentions": 128,
+    "episodes": 31,
+    "role": "新校长/制度化改革者；代表体面、秩序、压制和以进步话术包装控制。",
+    "skill_name": "sex-education/hope-haddon"
+  },
+  {
+    "slug": "jakob-nyman",
+    "display": "Jakob Nyman",
+    "tier": "B 重要配角",
+    "group": "次要人物",
+    "mentions": 103,
+    "episodes": 19,
+    "role": "Ola父亲、Jean亲密关系线关键人物；代表直接、手艺人式生活感和家庭责任。",
+    "skill_name": "sex-education/jakob-nyman"
+  },
+  {
+    "slug": "colin-hendricks",
+    "display": "Colin Hendricks",
+    "tier": "C 功能配角",
+    "group": "次要人物",
+    "mentions": 98,
+    "episodes": 20,
+    "role": "教师线喜剧与温情来源；代表成人世界里的笨拙善意、音乐和教育现场的普通人感。",
+    "skill_name": "sex-education/colin-hendricks"
+  },
+  {
+    "slug": "rahim",
+    "display": "Rahim",
+    "tier": "B 重要配角",
+    "group": "次要人物",
+    "mentions": 72,
+    "episodes": 15,
+    "role": "Eric关系线重要人物；诗性、理性、酷儿身份与情感选择的镜像。",
+    "skill_name": "sex-education/rahim"
+  },
+  {
+    "slug": "abbi-montgomery",
+    "display": "Abbi Montgomery",
+    "tier": "B 重要配角",
+    "group": "次要人物",
+    "mentions": 72,
+    "episodes": 10,
+    "role": "Cavendish群体核心之一；代表正能量社群、跨性别身份、亲密关系和表面和谐下的压抑。",
+    "skill_name": "sex-education/abbi-montgomery"
+  },
+  {
+    "slug": "emily-sands",
+    "display": "Emily Sands",
+    "tier": "C 功能配角",
+    "group": "次要人物",
+    "mentions": 70,
+    "episodes": 17,
+    "role": "教师线重要人物；代表温柔教育、文学支持和对Maeve潜力的看见。",
+    "skill_name": "sex-education/emily-sands"
+  },
+  {
+    "slug": "sean-wiley",
+    "display": "Sean Wiley",
+    "tier": "B 重要配角",
+    "group": "次要人物",
+    "mentions": 62,
+    "episodes": 10,
+    "role": "Maeve哥哥；家庭混乱、街头生存和不可靠亲情的体现。",
+    "skill_name": "sex-education/sean-wiley"
+  },
+  {
+    "slug": "erin-wiley",
+    "display": "Erin Wiley",
+    "tier": "B 重要配角",
+    "group": "次要人物",
+    "mentions": 61,
+    "episodes": 15,
+    "role": "Maeve母亲；成瘾、贫困、亲情和信任崩塌的核心来源。",
+    "skill_name": "sex-education/erin-wiley"
+  },
+  {
+    "slug": "remi-milburn",
+    "display": "Remi Milburn",
+    "tier": "B 重要配角",
+    "group": "次要人物",
+    "mentions": 58,
+    "episodes": 12,
+    "role": "Otis父亲；魅力、逃避责任、男性自恋和家庭伤害的重要来源。",
+    "skill_name": "sex-education/remi-milburn"
+  },
+  {
+    "slug": "steve-morley",
+    "display": "Steve Morley",
+    "tier": "B 重要配角",
+    "group": "次要人物",
+    "mentions": 53,
+    "episodes": 16,
+    "role": "Aimee关系线关键人物；代表温和陪伴、男性善意和创伤恢复中“好人也要学边界”。",
+    "skill_name": "sex-education/steve-morley"
+  },
+  {
+    "slug": "maureen-groff",
+    "display": "Maureen Groff",
+    "tier": "B 重要配角",
+    "group": "次要人物",
+    "mentions": 53,
+    "episodes": 21,
+    "role": "Adam母亲/Michael伴侣线关键人物；代表长期压抑后的自我重启和家庭关系修复。",
+    "skill_name": "sex-education/maureen-groff"
+  },
+  {
+    "slug": "joanna",
+    "display": "Joanna",
+    "tier": "C 功能配角",
+    "group": "次要人物",
+    "mentions": 47,
+    "episodes": 9,
+    "role": "Jean妹妹线角色；带出原生家庭、姐妹关系和成年人创伤回声。",
+    "skill_name": "sex-education/joanna"
+  },
+  {
+    "slug": "anwar",
+    "display": "Anwar",
+    "tier": "B 重要配角",
+    "group": "次要人物",
+    "mentions": 46,
+    "episodes": 21,
+    "role": "Ruby小团体成员与酷儿配角；校园阶层、毒舌和身份标签的重要补充。",
+    "skill_name": "sex-education/anwar"
+  },
+  {
+    "slug": "olivia",
+    "display": "Olivia",
+    "tier": "B 重要配角",
+    "group": "次要人物",
+    "mentions": 45,
+    "episodes": 17,
+    "role": "Ruby小团体成员；体现校园美貌秩序、身体焦虑、性问题和同伴压力。",
+    "skill_name": "sex-education/olivia"
+  },
+  {
+    "slug": "roman",
+    "display": "Roman",
+    "tier": "B 重要配角",
+    "group": "次要人物",
+    "mentions": 44,
+    "episodes": 8,
+    "role": "Abbi伴侣与Cavendish线角色；围绕身体、亲密、转变和被欲望看见。",
+    "skill_name": "sex-education/roman"
+  }
+]

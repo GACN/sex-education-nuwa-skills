@@ -1,0 +1,17 @@
+Sex Education 人物Skill 女娲版归档副本
+
+源目录: /data/data/com.termux/files/home/.hermes/skills/sex-education
+归档目录: /storage/emulated/0/Music/每日归档/2026-05-19_Sex_Education_人物Skill_女娲版
+归档日期: 2026-05-19
+人物 skill 数: 29
+文件总数: 408
+
+入口文件:
+- README.md
+- 人物分层总表.md
+- character_index.json
+- Nuwa质量自检报告.md
+
+说明:
+这是 Hermes skill 库 sex-education 分类的副本，用于每日归档展示/备份。
+正式可加载版本仍在 ~/.hermes/skills/sex-education。

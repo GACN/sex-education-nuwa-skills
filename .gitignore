@@ -1,0 +1,9 @@
+# local/editor files
+.DS_Store
+*.tmp
+*.bak
+
+# do not commit original transcript sources
+*.docx
+*.srt
+*.vtt
